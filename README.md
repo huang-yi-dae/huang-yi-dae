@@ -39,10 +39,13 @@
 | **[Dae Skills](https://github.com/huang-yi-dae/Dae_Skills)** | 我自己在用的 AI Agent Skills 合集，遵循 Agent Skills 开放标准，每个 Skill 附 SemVer 变更日志。 | Markdown · Agent Skills |
 | **[agents-radar](https://github.com/huang-yi-dae/agents-radar)** | 每日双语 AI 开源生态摘要，GitHub Actions 定时产出，可订阅 RSS。 | TypeScript · GitHub Actions · MCP |
 | **[agent-search](https://github.com/huang-yi-dae/agent-search)** | 面向 AI Agent 的零配置检索路由：本地 CLI + 按次计费 HTTP API。 | TypeScript · Node.js · HTTP 402 |
+| **[CS336 Lab](https://github.com/huang-yi-dae/cs336-lab)** | Stanford CS336 课程作业的可视化实验台：7 个交互实验，每个都标注 REAL / SIMULATION 分级。 | Vite 5 · React 18 · TypeScript 5 · Vitest 2 |
 
 更多公开项目：[知研 · ZhiHeng](https://github.com/huang-yi-dae/zhiyan)（AI 思辨陪练）、[sync-skills](https://github.com/huang-yi-dae/sync-skills)（跨 AI 编码工具的 Skill 同步管理器）等。
 
-> 计划发布中（仓库地址待补）：`cs336-lab`、`qwen3-rag-lab`、`dsh-qq-companion`。
+> `cs336-lab` 是非官方学生项目，课程内容与作业版权归 Stanford CS336 团队所有；该仓库不提供作业答案。
+>
+> 计划发布中（仓库地址待补）：`qwen3-rag-lab`、`dsh-qq-companion`。
 
 ## elsewhere
 
